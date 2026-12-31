@@ -26317,16 +26317,16 @@ Du kan läsa mer om varför detta kan behövas här
 															<v8:content>Stegtider</v8:content>
 														</v8:item>
 													</Title>
-													<Group>AlwaysHorizontal</Group>
+													<Group>Horizontal</Group>
 													<Behavior>Collapsible</Behavior>
 													<Collapsed>true</Collapsed>
 													<ControlRepresentation>Picture</ControlRepresentation>
 													<ExtendedTooltip name="ГруппаСтатистикаШаговРасширеннаяПодсказка" id="20015"/>
 													<ChildItems>
 														<UsualGroup name="СтатистикаШаговЛевыйСтолбец" id="20016">
-															<Group>Vertical</Group>
-															<Width>50</Width>
+															<Width>48</Width>
 															<HorizontalStretch>false</HorizontalStretch>
+															<Group>Vertical</Group>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="СтатистикаШаговЛевыйСтолбецРасширеннаяПодсказка" id="20017"/>
@@ -26342,15 +26342,15 @@ Du kan läsa mer om varför detta kan behövas här
 																		<Title formatted="false">
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Время шагов и операций сохраняется в один файл JSONL за прогон.</v8:content>
+																				<v8:content>Время шагов и операций за прогон сохраняется в JSONL.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Save step and operation timings to a separate JSONL file at the end of the run. Disabled by default.</v8:content>
+																				<v8:content>Save step timings to one JSONL file per run.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>sv</v8:lang>
-																				<v8:content>Spara tidsdata för steg och åtgärder i en separat JSONL-fil när körningen är klar. Avstängt som standard.</v8:content>
+																				<v8:content>Spara stegtider i en JSONL-fil per körning.</v8:content>
 																			</v8:item>
 																		</Title>
 																	</ExtendedTooltip>
@@ -26362,6 +26362,9 @@ Du kan läsa mer om varför detta kan behövas här
 																	<DataPath>Объект.ПутьКФайлуДляВыгрузкиСтатистикиПроизводительности</DataPath>
 																	<TitleLocation>Top</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																	<Width>48</Width>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<HorizontalStretch>true</HorizontalStretch>
 																	<ChoiceButton>true</ChoiceButton>
 																	<ClearButton>true</ClearButton>
 																	<ContextMenu name="ПутьКФайлуДляВыгрузкиСтатистикиПроизводительностиКонтекстноеМеню" id="20007"/>
@@ -26370,15 +26373,15 @@ Du kan läsa mer om varför detta kan behövas här
 																		<Title formatted="false">
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Enter a file in an existing directory, e.g. $workspaceRoot/VAStepTimings.jsonl. Each run replaces the previous file.</v8:content>
+																				<v8:content>Choose a file in an existing folder. Each run overwrites it.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Выберите файл в существующем каталоге. При следующей выгрузке файл будет заменён.</v8:content>
+																				<v8:content>Выберите файл в существующей папке. Файл будет перезаписан.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>sv</v8:lang>
-																				<v8:content>Ange en fil i en befintlig katalog, t.ex. $workspaceRoot/VAStepTimings.jsonl. Varje körning ersätter den tidigare filen.</v8:content>
+																				<v8:content>Välj en fil i en befintlig mapp. Filen skrivs över vid varje körning.</v8:content>
 																			</v8:item>
 																		</Title>
 																	</ExtendedTooltip>
@@ -26389,39 +26392,45 @@ Du kan läsa mer om varför detta kan behövas här
 															</ChildItems>
 														</UsualGroup>
 														<UsualGroup name="СтатистикаШаговПравыйСтолбец" id="20018">
+															<Width>32</Width>
+															<HorizontalStretch>false</HorizontalStretch>
 															<Group>Vertical</Group>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="СтатистикаШаговПравыйСтолбецРасширеннаяПодсказка" id="20019"/>
 															<ChildItems>
+																<Button name="ОткрытьСтатистикуШагов" id="20012">
+																	<Type>UsualButton</Type>
+																	<Representation>Text</Representation>
+																	<Width>26</Width>
+																	<CommandName>Form.Command.ОткрытьСтатистикуШагов</CommandName>
+																	<ExtendedTooltip name="ОткрытьСтатистикуШаговРасширеннаяПодсказка" id="20013"/>
+																</Button>
 																<InputField name="ПорогПодробнойСтатистикиШаговВСекундах" id="20009">
 																	<DataPath>Объект.ПорогПодробнойСтатистикиШаговВСекундах</DataPath>
 																	<TitleLocation>Top</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																	<Width>8</Width>
+																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ПорогПодробнойСтатистикиШаговВСекундахКонтекстноеМеню" id="20010"/>
 																	<ExtendedTooltip name="ПорогПодробнойСтатистикиШаговВСекундахРасширеннаяПодсказка" id="20011">
 																		<AutoMaxWidth>false</AutoMaxWidth>
 																		<Title formatted="false">
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>По умолчанию 5 секунд. Укажите 0, чтобы видеть события всех измеренных операций.</v8:content>
+																				<v8:content>По умолчанию 5 с. Укажите 0 для всех шагов.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Keep operation events for steps lasting at least this many seconds. The default is 5. Set to 0 for all measured steps.</v8:content>
+																				<v8:content>Default is 5 seconds. Set to 0 for all steps.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>sv</v8:lang>
-																				<v8:content>Spara händelser för steg som tar minst så här många sekunder. Standardvärdet är 5. Ange 0 för alla uppmätta steg.</v8:content>
+																				<v8:content>Standardvärdet är 5 sekunder. Ange 0 för alla steg.</v8:content>
 																			</v8:item>
 																		</Title>
 																	</ExtendedTooltip>
 																</InputField>
-																<Button name="ОткрытьСтатистикуШагов" id="20012">
-																	<Type>UsualButton</Type>
-																	<CommandName>Form.Command.ОткрытьСтатистикуШагов</CommandName>
-																	<ExtendedTooltip name="ОткрытьСтатистикуШаговРасширеннаяПодсказка" id="20013"/>
-																</Button>
 															</ChildItems>
 														</UsualGroup>
 													</ChildItems>
