@@ -73,6 +73,9 @@
 			<VerticalStretch>true</VerticalStretch>
 			<ContextMenu name="ДокументОтчетаКонтекстноеМеню" id="7"/>
 			<ExtendedTooltip name="ДокументОтчетаРасширеннаяПодсказка" id="8"/>
+			<Events>
+				<Event name="OnClick">ДокументОтчетаПриНажатии</Event>
+			</Events>
 		</HTMLDocumentField>
 	</ChildItems>
 	<Attributes>
